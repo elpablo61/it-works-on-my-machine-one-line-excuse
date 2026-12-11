@@ -6,7 +6,7 @@
 
 An entry for the make.fun bounty **It Works on My Machine: One Line Excuse**.
 
-The line: the excuse right after "it works on my machine" — it only worked when you clicked once, and the client double-clicked it at 9 a.m. in front of the whole board. One exact difference, one exact hour, one exact audience.
+The line: the excuse right after "it works on my machine" — it only worked when you clicked once, and Mara double-clicked it at 9 a.m. live in front of the whole board. One exact difference, one exact hour, one exact person watching.
 
 ## How it works
 

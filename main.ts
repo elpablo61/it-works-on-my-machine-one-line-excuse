@@ -1,8 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY_PARTS = [
-  "because it only worked when you clicked once, and the client",
-  "double-clicked it at 9 a.m. in front of the whole board.",
+  "because it only worked when you clicked once, and Mara",
+  "double-clicked it at 9 a.m. live in front of the whole board.",
 ];
 
 const entry = ENTRY_PARTS.join(" ");
